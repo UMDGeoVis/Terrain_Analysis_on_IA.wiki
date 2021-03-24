@@ -12,7 +12,7 @@ The same list can be obtained from the command line running the following comman
 
     [operation]
 
-          the operation argument can be vtall, all, meancurv, concurv, gcurv, mccurv, eslope, tslope, crit.
+          the operation argument can be vtall, all, meancurv, concurv, gcurv, mccurv, eslope, tslope, crit, rough, gradient, morse.
 
         vtall
            extracts all the VT relations of the input mesh (prints timings - no output).
@@ -39,10 +39,19 @@ The same list can be obtained from the command line running the following comman
            computes the the slope values for each edge of the mesh.
 
         tslope
-           computes the the slope values for each triangle of the mesh.
+           computes the slope values for each triangle of the mesh.
 
         crit
            computes the critical points of the mesh.
+        
+        rough
+           computes the roughness value for each vertex of the mesh.
+ 
+        gradient
+           computes a multi-field gradient value for each vertex of the mesh.
+        
+        morse
+           computes the Forman gradient field and extract the critical network of the mesh.
 
     [mesh_name]
 
